@@ -45,3 +45,4 @@ Draco
 Vega
 Altair
 Sirius
+Rigel
