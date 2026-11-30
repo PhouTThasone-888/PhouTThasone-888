@@ -42,3 +42,4 @@ Pulsar
 Cygnus
 Lyra
 Draco
+Vega
