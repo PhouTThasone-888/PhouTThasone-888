@@ -41,3 +41,4 @@ Heliosphere
 Pulsar
 Cygnus
 Lyra
+Draco
