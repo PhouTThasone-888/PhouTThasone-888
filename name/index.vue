@@ -44,3 +44,4 @@ Lyra
 Draco
 Vega
 Altair
+Sirius
