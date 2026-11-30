@@ -39,3 +39,4 @@ Synergy
 Quasar
 Heliosphere
 Pulsar
+Cygnus
