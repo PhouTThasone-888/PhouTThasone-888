@@ -43,3 +43,4 @@ Cygnus
 Lyra
 Draco
 Vega
+Altair
