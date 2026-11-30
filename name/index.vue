@@ -40,3 +40,4 @@ Quasar
 Heliosphere
 Pulsar
 Cygnus
+Lyra
