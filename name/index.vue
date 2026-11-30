@@ -46,3 +46,4 @@ Vega
 Altair
 Sirius
 Rigel
+Antares
