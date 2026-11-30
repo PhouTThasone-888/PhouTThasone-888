@@ -47,3 +47,4 @@ Altair
 Sirius
 Rigel
 Antares
+Arcturus
