@@ -9,3 +9,4 @@ Canopus
 Bellatrix
 Aldebaran
 Betelgeuse
+Fomalhaut
