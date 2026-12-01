@@ -3,3 +3,4 @@ Capella
 Procyon
 Spica
 Pollux
+Deneb
