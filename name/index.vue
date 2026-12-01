@@ -16,3 +16,4 @@ Acrux
 Mimosa
 Shaula
 Castor
+Gacrux
