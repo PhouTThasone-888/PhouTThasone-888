@@ -6,3 +6,4 @@ Pollux
 Deneb
 Regulus
 Canopus
+Bellatrix
