@@ -8,3 +8,4 @@ Regulus
 Canopus
 Bellatrix
 Aldebaran
+Betelgeuse
