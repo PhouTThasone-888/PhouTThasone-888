@@ -12,3 +12,4 @@ Betelgeuse
 Fomalhaut
 Achernar
 Hadar
+Acrux
