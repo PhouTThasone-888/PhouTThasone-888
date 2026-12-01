@@ -18,3 +18,4 @@ Shaula
 Castor
 Gacrux
 Elnath
+Miaplacidus
