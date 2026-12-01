@@ -10,3 +10,4 @@ Bellatrix
 Aldebaran
 Betelgeuse
 Fomalhaut
+Achernar
