@@ -5,3 +5,4 @@ Spica
 Pollux
 Deneb
 Regulus
+Canopus
