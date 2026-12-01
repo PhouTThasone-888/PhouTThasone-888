@@ -13,3 +13,4 @@ Fomalhaut
 Achernar
 Hadar
 Acrux
+Mimosa
