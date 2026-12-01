@@ -15,3 +15,4 @@ Hadar
 Acrux
 Mimosa
 Shaula
+Castor
