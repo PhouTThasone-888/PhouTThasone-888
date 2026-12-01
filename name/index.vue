@@ -14,3 +14,4 @@ Achernar
 Hadar
 Acrux
 Mimosa
+Shaula
