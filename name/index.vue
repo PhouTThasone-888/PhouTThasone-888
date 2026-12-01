@@ -11,3 +11,4 @@ Aldebaran
 Betelgeuse
 Fomalhaut
 Achernar
+Hadar
