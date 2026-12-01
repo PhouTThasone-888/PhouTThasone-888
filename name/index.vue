@@ -1,3 +1,4 @@
 Halcyon
 Capella
 Procyon
+Spica
