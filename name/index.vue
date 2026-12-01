@@ -4,3 +4,4 @@ Procyon
 Spica
 Pollux
 Deneb
+Regulus
