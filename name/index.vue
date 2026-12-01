@@ -7,3 +7,4 @@ Deneb
 Regulus
 Canopus
 Bellatrix
+Aldebaran
