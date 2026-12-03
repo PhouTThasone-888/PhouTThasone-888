@@ -8,3 +8,4 @@ Wezen
 Sargas
 Kaus
 Avior
+Alkaid
