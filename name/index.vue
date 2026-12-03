@@ -5,3 +5,4 @@ Alioth
 Dubhe
 Mirfak
 Wezen
+Sargas
