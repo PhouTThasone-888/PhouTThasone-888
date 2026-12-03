@@ -4,3 +4,4 @@ Alnitak
 Alioth
 Dubhe
 Mirfak
+Wezen
