@@ -7,3 +7,4 @@ Mirfak
 Wezen
 Sargas
 Kaus
+Avior
