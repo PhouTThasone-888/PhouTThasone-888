@@ -6,3 +6,4 @@ Dubhe
 Mirfak
 Wezen
 Sargas
+Kaus
