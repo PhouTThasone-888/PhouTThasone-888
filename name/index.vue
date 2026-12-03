@@ -2,3 +2,4 @@
 Alnilam
 Alnitak
 Alioth
+Dubhe
