@@ -17,3 +17,4 @@ Alsephina
 Mirzam
 Alphard
 Hamal
+Algieba
