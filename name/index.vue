@@ -16,3 +16,4 @@ Peacock
 Alsephina
 Mirzam
 Alphard
+Hamal
