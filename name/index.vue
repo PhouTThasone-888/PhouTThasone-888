@@ -18,3 +18,4 @@ Mirzam
 Alphard
 Hamal
 Algieba
+Diphda
