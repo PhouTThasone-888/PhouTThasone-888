@@ -12,3 +12,4 @@ Alkaid
 Menkalinan
 Atria
 Alhena
+Peacock
