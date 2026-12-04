@@ -9,3 +9,4 @@ Sargas
 Kaus
 Avior
 Alkaid
+Menkalinan
