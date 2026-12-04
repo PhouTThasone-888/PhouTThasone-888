@@ -19,3 +19,4 @@ Alphard
 Hamal
 Algieba
 Diphda
+Nunki
