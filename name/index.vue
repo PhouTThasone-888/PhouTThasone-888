@@ -1,1 +1,1 @@
-MY BANK IS name si mkdir ffff fff
+MY BANK IS name  
