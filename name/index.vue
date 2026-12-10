@@ -1,1 +1,1 @@
-MY BANK IS name  
+MY BANK IS name  bank
