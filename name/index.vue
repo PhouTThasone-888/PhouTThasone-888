@@ -8,3 +8,4 @@ Enif
 Sadalmelik
 Sadalsuud
 Skat
+Ankaa
