@@ -6,3 +6,4 @@ Markab
 Algenib
 Enif
 Sadalmelik
+Sadalsuud
