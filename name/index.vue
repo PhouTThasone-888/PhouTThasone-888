@@ -7,3 +7,4 @@ Algenib
 Enif
 Sadalmelik
 Sadalsuud
+Skat
