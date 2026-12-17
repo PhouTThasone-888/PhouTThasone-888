@@ -5,3 +5,4 @@ Scheat
 Markab
 Algenib
 Enif
+Sadalmelik
