@@ -13,3 +13,4 @@ Caph
 Shedir
 Ruchbah
 Achird
+Navi
