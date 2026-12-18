@@ -10,3 +10,4 @@ Sadalsuud
 Skat
 Ankaa
 Caph
+Shedir
