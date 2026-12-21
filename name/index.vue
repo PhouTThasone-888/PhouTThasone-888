@@ -23,3 +23,4 @@ Baten
 Dheneb
 Mesartim
 Sheratan
+Mothallah
