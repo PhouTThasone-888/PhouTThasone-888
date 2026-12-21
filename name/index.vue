@@ -20,3 +20,4 @@ Kaffaljidhma
 Menkar
 Mira
 Baten
+Dheneb
