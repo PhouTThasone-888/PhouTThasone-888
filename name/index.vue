@@ -17,3 +17,4 @@ Navi
 Cih
 Segin
 Kaffaljidhma
+Menkar
