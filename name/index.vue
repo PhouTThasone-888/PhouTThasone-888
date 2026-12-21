@@ -16,3 +16,4 @@ Achird
 Navi
 Cih
 Segin
+Kaffaljidhma
