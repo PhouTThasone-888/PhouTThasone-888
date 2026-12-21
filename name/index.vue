@@ -22,3 +22,4 @@ Mira
 Baten
 Dheneb
 Mesartim
+Sheratan
