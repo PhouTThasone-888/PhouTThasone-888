@@ -15,3 +15,4 @@ Ruchbah
 Achird
 Navi
 Cih
+Segin
