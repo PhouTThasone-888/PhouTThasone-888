@@ -35,3 +35,4 @@ Sarin
 Maasym
 Sabik
 Yed
+Cebalrai
