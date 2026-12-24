@@ -30,3 +30,4 @@ Zubenelgenubi
 Zubeneschamali
 Unukalhai
 Kornephoros
+Rasalgethi
