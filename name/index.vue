@@ -36,3 +36,4 @@ Maasym
 Sabik
 Yed
 Cebalrai
+Lesath
