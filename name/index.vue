@@ -27,3 +27,4 @@ Mothallah
 Alrescha
 Revati
 Zubenelgenubi
+Zubeneschamali
