@@ -32,3 +32,4 @@ Unukalhai
 Kornephoros
 Rasalgethi
 Sarin
+Maasym
