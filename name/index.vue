@@ -29,3 +29,4 @@ Revati
 Zubenelgenubi
 Zubeneschamali
 Unukalhai
+Kornephoros
