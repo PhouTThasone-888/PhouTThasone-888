@@ -33,3 +33,4 @@ Kornephoros
 Rasalgethi
 Sarin
 Maasym
+Sabik
