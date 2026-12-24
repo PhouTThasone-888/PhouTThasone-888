@@ -34,3 +34,4 @@ Rasalgethi
 Sarin
 Maasym
 Sabik
+Yed
