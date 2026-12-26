@@ -1,3 +1,4 @@
 Ascella
 Albaldah
 Rukbat
+Arkab
