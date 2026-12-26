@@ -4,3 +4,4 @@ Rukbat
 Arkab
 Alnasl
 Nash
+Terebellum
