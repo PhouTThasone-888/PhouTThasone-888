@@ -8,3 +8,4 @@ Terebellum
 Ainalrami
 Polis
 Dabih
+Algedi
