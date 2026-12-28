@@ -13,3 +13,4 @@ DenebAlgedi
 Nashira
 Alshat
 Dorsum
+Castra
