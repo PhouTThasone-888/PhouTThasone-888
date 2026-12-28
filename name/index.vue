@@ -10,3 +10,4 @@ Polis
 Dabih
 Algedi
 DenebAlgedi
+Nashira
