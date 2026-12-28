@@ -9,3 +9,4 @@ Ainalrami
 Polis
 Dabih
 Algedi
+DenebAlgedi
