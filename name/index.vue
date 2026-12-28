@@ -12,3 +12,4 @@ Algedi
 DenebAlgedi
 Nashira
 Alshat
+Dorsum
