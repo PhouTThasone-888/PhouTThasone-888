@@ -19,3 +19,4 @@ Rotanev
 Sualocin
 Tarazed
 Alshain
+Sulafat
