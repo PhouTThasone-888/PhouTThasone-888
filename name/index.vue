@@ -21,3 +21,4 @@ Tarazed
 Alshain
 Sulafat
 Sheliak
+Albireo
