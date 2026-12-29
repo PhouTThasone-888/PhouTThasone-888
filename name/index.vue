@@ -24,3 +24,4 @@ Sheliak
 Albireo
 Sadr
 Gienah
+Fawaris
