@@ -23,3 +23,4 @@ Sulafat
 Sheliak
 Albireo
 Sadr
+Gienah
