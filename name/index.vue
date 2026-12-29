@@ -25,3 +25,4 @@ Albireo
 Sadr
 Gienah
 Fawaris
+Denebola
