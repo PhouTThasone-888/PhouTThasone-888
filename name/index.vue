@@ -26,3 +26,4 @@ Sadr
 Gienah
 Fawaris
 Denebola
+Zosma
