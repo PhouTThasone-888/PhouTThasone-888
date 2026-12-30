@@ -29,3 +29,4 @@ Denebola
 Zosma
 Chort
 Adhafera
+Algeiba
