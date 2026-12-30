@@ -27,3 +27,4 @@ Gienah
 Fawaris
 Denebola
 Zosma
+Chort
