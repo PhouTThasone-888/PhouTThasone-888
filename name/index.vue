@@ -36,3 +36,4 @@ Alterf
 Vindemiatrix
 Porrima
 Auva
+Zaniah
