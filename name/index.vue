@@ -33,3 +33,4 @@ Algeiba
 Subra
 Rasalas
 Alterf
+Vindemiatrix
