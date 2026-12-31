@@ -43,3 +43,4 @@ Khambalia
 Muphrid
 Nekkar
 Seginus
+Izar
