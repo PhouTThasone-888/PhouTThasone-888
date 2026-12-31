@@ -42,3 +42,4 @@ Syrma
 Khambalia
 Muphrid
 Nekkar
+Seginus
