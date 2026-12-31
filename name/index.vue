@@ -39,3 +39,4 @@ Auva
 Zaniah
 Heze
 Syrma
+Khambalia
