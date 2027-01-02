@@ -51,3 +51,4 @@ Gemma
 Nusakan
 Rastaban
 Eltanin
+Kuma
