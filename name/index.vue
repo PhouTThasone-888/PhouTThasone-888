@@ -45,3 +45,4 @@ Nekkar
 Seginus
 Izar
 Alkalurops
+Merga
