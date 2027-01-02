@@ -44,3 +44,4 @@ Muphrid
 Nekkar
 Seginus
 Izar
+Alkalurops
