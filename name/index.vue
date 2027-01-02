@@ -48,3 +48,4 @@ Alkalurops
 Merga
 Ceginus
 Gemma
+Nusakan
