@@ -53,3 +53,4 @@ Rastaban
 Eltanin
 Kuma
 Grumium
+Thuban
